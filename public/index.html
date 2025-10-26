@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Storied International - Carousel</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </head>
+  <body class="overflow-x-hidden">
+    <header id="home" class="relative z-50">
+      <nav
+        id="nav-main"
+        class="absolute top-0 left-0 right-0 z-[99] w-full bg-black/10 transition-all duration-1000"
+      >
+        <div
+          class="flex justify-between items-center px-4 sm:px-10 py-2 max-w-screen-2xl mx-auto"
+        >
+          <div>
+            <img
+              src="assets/images/logo.png"
+              alt="Storied International"
+              class="w-32"
+            />
+          </div>
+          <!-- Desktop Menu -->
+          <div class="hidden md:block">
+            <ul class="flex gap-3 text-white transition-colors duration-300">
+              <li>
+                <a
+                  href="#home"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  Home
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#about"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  About Us
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  Services
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  Contact Us
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#gallery"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  Gallery
+                </a>
+              </li>
+            </ul>
+          </div>
+          <!-- Mobile Menu Button -->
+          <div class="md:hidden">
+            <button id="mobile-menu-button-main" class="text-white">
+              <svg
+                class="w-8 h-8"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div
+          id="mobile-menu-main"
+          class="hidden md:hidden bg-black/50 backdrop-blur-sm"
+        >
+          <ul class="flex flex-col items-center gap-4 py-4 text-white">
+            <li><a href="#home" class="mobile-menu-link">Home</a></li>
+            <li><a href="#about" class="mobile-menu-link">About Us</a></li>
+            <li><a href="#services" class="mobile-menu-link">Services</a></li>
+            <li><a href="#gallery" class="mobile-menu-link">Gallery</a></li>
+            <li><a href="#contact" class="mobile-menu-link">Contact Us</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div id="hero" class="relative w-full h-screen overflow-hidden">
+        <div class="overlay"></div>
+        <!-- Image slides -->
+        <div
+          class="absolute top-1/2 left-1/2 w-full -translate-x-1/2 -translate-y-1/2 z-60 text-center text-white font-bold px-4"
+        >
+          <h1 class="ml16 text-4xl md:text-6xl lg:text-7xl">Made With Love.</h1>
+          <h1
+            class="ml16 text-4xl md:text-6xl lg:text-7xl"
+            style="display: none"
+          >
+            Grant Weddings.
+          </h1>
+          <h1
+            class="ml16 text-4xl md:text-6xl lg:text-7xl"
+            style="display: none"
+          >
+            Celebration Stories.
+          </h1>
+          <button
+            class="border border-white text-white px-6 md:px-8 py-3 mt-6 cursor-pointer font-medium tracking-wide uppercase text-xs md:text-sm hover:bg-amber-500 hover:border-amber-500 hover:text-white transition-colors"
+          >
+            View Our Works
+          </button>
+        </div>
+        <img
+          src="assets/images/carousel/1.webp"
+          alt="Image 1"
+          class="carousel-image active absolute w-full h-full object-cover opacity-0 object-top z-20"
+        />
+        <img
+          src="assets/images/carousel/2.webp"
+          alt="Image 2"
+          class="carousel-image absolute w-full h-full object-cover opacity-0 object-top z-20"
+        />
+        <img
+          src="assets/images/carousel/3.webp"
+          alt="Image 3"
+          class="carousel-image absolute w-full h-full object-cover opacity-0 object-top z-20"
+        />
+
+        <!-- Navigation buttons -->
+        <div
+          class="absolute bottom-6 md:bottom-10 left-1/2 -translate-x-1/2 flex space-x-4 z-60"
+        >
+          <button
+            class="carousel-button w-3 h-3 md:w-4 md:h-4 bg-transparent rounded-full border-2 border-white cursor-pointer"
+          ></button>
+          <button
+            class="carousel-button w-3 h-3 md:w-4 md:h-4 bg-transparent rounded-full border-2 border-white cursor-pointer"
+          ></button>
+          <button
+            class="carousel-button w-3 h-3 md:w-4 md:h-4 bg-transparent rounded-full border-2 border-white cursor-pointer"
+          ></button>
+        </div>
+      </div>
+    </header>
+
+    <nav
+      id="nav-scrolled"
+      class="fixed top-0 left-0 right-0 z-[98] w-full bg-stone-800 text-white transition-all duration-1000 transform -translate-y-full"
+    >
+      <div
+        class="flex justify-between items-center px-4 sm:px-10 py-2 max-w-screen-2xl mx-auto"
+      >
+        <div>
+          <img
+            src="assets/images/logo.png"
+            alt="Storied International"
+            class="w-32"
+          />
+        </div>
+        <!-- Desktop Menu -->
+        <div class="hidden md:block">
+          <ul class="flex gap-3 text-white transition-colors duration-300">
+            <li>
+              <a
+                href="#home"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                Home
+              </a>
+            </li>
+            <li>
+              <a
+                href="#about"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                About Us
+              </a>
+            </li>
+            <li>
+              <a
+                href="#services"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                Services
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                Contact Us
+              </a>
+            </li>
+            <li>
+              <a
+                href="#gallery"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                Gallery
+              </a>
+            </li>
+          </ul>
+        </div>
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <button id="mobile-menu-button-scrolled" class="text-white">
+            <svg
+              class="w-8 h-8"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu-scrolled"
+        class="hidden md:hidden bg-stone-800/90 backdrop-blur-sm"
+      >
+        <ul class="flex flex-col items-center gap-4 py-4 text-white">
+          <li><a href="#home" class="mobile-menu-link">Home</a></li>
+          <li><a href="#about" class="mobile-menu-link">About Us</a></li>
+          <li><a href="#services" class="mobile-menu-link">Services</a></li>
+          <li><a href="#gallery" class="mobile-menu-link">Gallery</a></li>
+          <li><a href="#contact" class="mobile-menu-link">Contact Us</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- About Section -->
+    <section
+      id="about"
+      class="about-section relative py-16 md:py-24 lg:py-32 px-4 md:px-12 lg:px-20 bg-white overflow-hidden"
+    >
+      <div class="relative z-10 max-w-7xl mx-auto">
+        <!-- Section Header -->
+        <div class="about-header text-center mb-12 md:mb-20">
+          <p
+            class="text-sm font-medium text-amber-600 uppercase tracking-[0.2em] mb-4"
+          >
+            ABOUT US
+          </p>
+          <div class="w-16 h-px bg-amber-400 mx-auto mb-8"></div>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div
+          class="grid lg:grid-cols-2 gap-12 md:gap-16 lg:gap-20 items-center mb-16 md:mb-24"
+        >
+          <!-- Left Content -->
+          <div class="relative z-20 text-center lg:text-left">
+            <h2
+              class="about-main-heading text-3xl md:text-5xl lg:text-6xl font-light text-gray-900 mb-6 md:mb-8 leading-tight lg:leading-[1.1]"
+              data-aos="fade-right"
+            >
+              THE FIRST EXCLUSIVE<br />
+              <span class="font-normal text-amber-700">EVENT CURATOR</span
+              ><br />
+              IN INDIA
+            </h2>
+
+            <p
+              class="about-subheading text-sm font-medium text-amber-600 uppercase tracking-[0.15em] mb-6"
+              data-aos="fade-right"
+              data-aos-delay="100"
+            >
+              CRAFTING EXTRAORDINARY MOMENTS
+            </p>
+
+            <div
+              class="space-y-4 md:space-y-6 text-gray-700 leading-relaxed mb-6 md:mb-8"
+              data-aos="fade-right"
+              data-aos-delay="200"
+            >
+              <p class="about-paragraph text-base md:text-lg">
+                At Storied International, we believe that every event is a story
+                waiting to be told. Our passion is to bring these stories to
+                life with creativity, elegance, and flawless execution. As
+                India's premier event curators, we specialize in crafting
+                bespoke experiences that are as unique as our clients.
+              </p>
+
+              <p class="about-paragraph text-base md:text-lg">
+                Our journey began with a simple vision: to create moments that
+                transcend the ordinary. Today, that vision is at the heart of
+                everything we do. From lavish weddings to high-profile corporate
+                events and intimate milestone celebrations, we are dedicated to
+                making every occasion a landmark of its own.
+              </p>
+              <h3 class="text-2xl font-light text-gray-900 pt-4">
+                Our Philosophy
+              </h3>
+              <p class="about-paragraph text-base md:text-lg">
+                We are more than just planners; we are architects of dreams. Our
+                philosophy is built on a foundation of personalized service,
+                meticulous attention to detail, and a flair for the
+                extraordinary. We take the time to understand your vision, your
+                desires, and your story, ensuring that every element of your
+                event is a true reflection of you.
+              </p>
+            </div>
+
+            <button
+              class="about-button border border-amber-500 text-amber-700 px-6 md:px-8 py-3 font-medium tracking-wide uppercase text-xs md:text-sm hover:bg-amber-500 hover:text-white transition-colors"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              Discover Our Story
+            </button>
+          </div>
+
+          <!-- Right Content - Image with Mosaic Layout -->
+          <div class="relative" data-aos="fade-left">
+            <!-- Main Image with Mosaic Layout -->
+            <div
+              class="grid grid-cols-2 gap-2 md:gap-4 h-[300px] md:h-[400px] lg:h-[500px]"
+            >
+              <!-- Large Image -->
+              <div
+                class="about-image col-span-2 row-span-1 relative overflow-hidden rounded-lg shadow-lg"
+              >
+                <img
+                  src="assets/images/image1.webp"
+                  alt="Luxury Wedding Setup"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+
+              <!-- Small Images -->
+              <div
+                class="about-image relative overflow-hidden rounded-lg shadow-lg"
+              >
+                <img
+                  src="assets/images/image2.webp"
+                  alt="Corporate Event"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+
+              <div
+                class="about-image relative overflow-hidden rounded-lg shadow-lg"
+              >
+                <img
+                  src="assets/images/image3.webp"
+                  alt="Special Celebration"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            <!-- Statistics Overlay -->
+            <div
+              class="stat-card absolute bottom-4 md:bottom-8 left-4 md:left-8 bg-white/95 backdrop-blur-sm p-4 md:p-6 border border-amber-200 rounded-lg shadow-lg"
+            >
+              <div class="text-center">
+                <div
+                  class="text-2xl md:text-3xl font-light text-amber-700 mb-2"
+                >
+                  500+
+                </div>
+                <p
+                  class="text-xs md:text-sm font-medium text-amber-600 uppercase tracking-[0.15em]"
+                >
+                  Events Curated
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Statistics Grid -->
+        <div
+          class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 mb-16 md:mb-24"
+        >
+          <div
+            class="stat-card text-center p-4 md:p-8 border border-amber-200 hover:border-amber-300 transition-colors"
+            data-aos="fade-up"
+          >
+            <div class="text-2xl md:text-4xl font-light text-gray-900 mb-2">
+              15+
+            </div>
+            <p
+              class="text-xs md:text-sm font-medium text-amber-600 uppercase tracking-[0.15em]"
+            >
+              Years Experience
+            </p>
+          </div>
+          <div
+            class="stat-card text-center p-4 md:p-8 border border-amber-200 hover:border-amber-300 transition-colors"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="text-2xl md:text-4xl font-light text-gray-900 mb-2">
+              25+
+            </div>
+            <p
+              class="text-xs md:text-sm font-medium text-amber-600 uppercase tracking-[0.15em]"
+            >
+              Cities Covered
+            </p>
+          </div>
+          <div
+            class="stat-card text-center p-4 md:p-8 border border-amber-200 hover:border-amber-300 transition-colors"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="text-2xl md:text-4xl font-light text-gray-900 mb-2">
+              100%
+            </div>
+            <p
+              class="text-xs md:text-sm font-medium text-amber-600 uppercase tracking-[0.15em]"
+            >
+              Client Satisfaction
+            </p>
+          </div>
+          <div
+            class="stat-card text-center p-4 md:p-8 border border-amber-200 hover:border-amber-300 transition-colors"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="text-2xl md:text-4xl font-light text-gray-900 mb-2">
+              50+
+            </div>
+            <p
+              class="text-xs md:text-sm font-medium text-amber-600 uppercase tracking-[0.15em]"
+            >
+              Team Members
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-20 bg-gray-50 px-4 md:px-12 lg:px-20">
+      <div class="text-center mb-16 md:mb-24" data-aos="fade-up">
+        <p
+          class="text-sm font-medium text-amber-600 uppercase tracking-[0.2em] mb-4"
+        >
+          OUR SERVICES
+        </p>
+        <h2 class="text-4xl md:text-5xl font-light text-gray-900">
+          What We Offer
+        </h2>
+        <div class="w-16 h-px bg-amber-400 mx-auto mt-4"></div>
+        <p class="max-w-3xl mx-auto mt-6 text-gray-600 leading-relaxed">
+          We offer a comprehensive suite of services to ensure every detail of
+          your event is thoughtfully considered and flawlessly executed. From
+          the grandest visions to the most intimate details, our team is here to
+          bring your dream event to life.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Service Card 1: Luxury Weddings -->
+        <div
+          class="bg-white p-8 rounded-lg text-center shadow-lg hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center"
+          data-aos="fade-up"
+        >
+          <div class="text-amber-600 w-16 h-16">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"
+              />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-light text-gray-900 mt-6 mb-3">
+            Luxury Weddings
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            We craft breathtaking weddings that reflect your unique love story,
+            from intimate elopements to grand, multi-day celebrations.
+          </p>
+        </div>
+        <!-- Service Card 2: Corporate Events -->
+        <div
+          class="bg-white p-8 rounded-lg text-center shadow-lg hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="text-amber-600 w-16 h-16">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M20.25 14.15v4.075c0 1.313-.972 2.4-2.25 2.4h-11.5c-1.278 0-2.25-1.087-2.25-2.4V14.15M16.5 6.75h-9v-1.5c0-.414.336-.75.75-.75h7.5c.414 0 .75.336.75.75v1.5Z"
+              />
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4.5 14.152h15V9.452c0-1.313-.972-2.4-2.25-2.4h-10.5c-1.278 0-2.25 1.087-2.25 2.4v4.7Z"
+              />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-light text-gray-900 mt-6 mb-3">
+            Corporate Events
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            From product launches to international conferences, we design and
+            execute flawless corporate events that elevate your brand.
+          </p>
+        </div>
+        <!-- Service Card 3: Milestone Celebrations -->
+        <div
+          class="bg-white p-8 rounded-lg text-center shadow-lg hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="text-amber-600 w-16 h-16">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M21 11.25v8.25a2.25 2.25 0 0 1-2.25 2.25H5.25a2.25 2.25 0 0 1-2.25-2.25v-8.25M12 4.875A2.625 2.625 0 1 0 9.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1 1 14.625 7.5H12m0 0H9.375m13.125 4.125H2.25m19.5 0v.001"
+              />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-light text-gray-900 mt-6 mb-3">
+            Milestone Celebrations
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Birthdays, anniversaries, and special achievements deserve an
+            extraordinary celebration. We turn your milestones into cherished
+            memories.
+          </p>
+        </div>
+        <!-- Service Card 4: Decor & Design -->
+        <div
+          class="bg-white p-8 rounded-lg text-center shadow-lg hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div class="text-amber-600 w-16 h-16">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4 2.245 4.5 4.5 0 0 0 8.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 0 0 3.388-1.62m-5.043-.025a15.998 15.998 0 0 1 1.622-3.385m5.043.025a15.998 15.998 0 0 0 1.622-3.385m3.388 1.62a15.998 15.998 0 0 1-3.388 1.62m-5.043-.025a15.998 15.998 0 0 0-1.622 3.385m5.043.025a15.998 15.998 0 0 1-1.622 3.385m3.388-1.62a15.998 15.998 0 0 0 3.388-1.62m-5.043.025a15.998 15.998 0 0 1 1.622-3.385"
+              />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-light text-gray-900 mt-6 mb-3">
+            Decor & Design
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Our talented designers transform venues into immersive environments,
+            reflecting your personal style and the essence of the occasion.
+          </p>
+        </div>
+        <!-- Service Card 5: Catering & Cuisine -->
+        <div
+          class="bg-white p-8 rounded-lg text-center shadow-lg hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center"
+          data-aos="fade-up"
+          data-aos-delay="400"
+        >
+          <div class="text-amber-600 w-16 h-16">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.658-.463 1.243-1.117 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.117 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"
+              />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-light text-gray-900 mt-6 mb-3">
+            Catering & Cuisine
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Indulge your guests with an exquisite culinary journey, featuring
+            gourmet menus and artisanal cocktails tailored to your taste.
+          </p>
+        </div>
+        <!-- Service Card 6: Entertainment -->
+        <div
+          class="bg-white p-8 rounded-lg text-center shadow-lg hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center"
+          data-aos="fade-up"
+          data-aos-delay="500"
+        >
+          <div class="text-amber-600 w-16 h-16">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M9 9l10.5-3m0 6.553v3.75a2.25 2.25 0 0 1-1.632 2.163l-1.32.377a1.803 1.803 0 1 1-.99-3.467l2.31-.66a2.25 2.25 0 0 0 1.632-2.163zm0 0V7.5a2.25 2.25 0 0 1 2.25-2.25h3.75a2.25 2.25 0 0 1 2.25 2.25v3.75m-16.5-3.75h.008v.015h-.008V9z"
+              />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-light text-gray-900 mt-6 mb-3">
+            Entertainment
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Elevate your celebration with world-class entertainment, from live
+            bands and renowned DJs to captivating performance artists.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parallax Section -->
+    <section
+      class="parallax-section relative py-32 bg-cover bg-fixed bg-center"
+      style="
+        background-image: url('assets/images/photorealistic-wedding-venue-with-intricate-decor-ornaments.webp');
+      "
+    >
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div
+        class="relative z-10 text-center text-white max-w-4xl mx-auto px-4"
+        data-aos="zoom-in"
+      >
+        <h2 class="text-4xl md:text-5xl font-light leading-tight">
+          "The best and most beautiful things in the world cannot be seen or
+          even touched - they must be felt with the heart."
+        </h2>
+        <p class="mt-4 text-xl font-semibold">- Helen Keller</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="py-20 bg-white px-4 md:px-12 lg:px-20">
+      <div class="text-center mb-12 md:mb-20" data-aos="fade-up">
+        <p
+          class="text-sm font-medium text-amber-600 uppercase tracking-[0.2em] mb-4"
+        >
+          GALLERY
+        </p>
+        <h2 class="text-4xl md:text-5xl font-light text-gray-900">
+          Our Captured Moments
+        </h2>
+        <div class="w-16 h-px bg-amber-400 mx-auto mt-4"></div>
+      </div>
+
+      <div
+        id="gallery-grid"
+        class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"
+        data-aos="fade-up"
+      >
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-1_thumb.webp"
+            data-original="assets/images/gallery/storied-international-1.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-10_thumb.webp"
+            data-original="assets/images/gallery/storied-international-10.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-100_thumb.webp"
+            data-original="assets/images/gallery/storied-international-100.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-101_thumb.webp"
+            data-original="assets/images/gallery/storied-international-101.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-102_thumb.webp"
+            data-original="assets/images/gallery/storied-international-102.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-103_thumb.webp"
+            data-original="assets/images/gallery/storied-international-103.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-104_thumb.webp"
+            data-original="assets/images/gallery/storied-international-104.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-105_thumb.webp"
+            data-original="assets/images/gallery/storied-international-105.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-106_thumb.webp"
+            data-original="assets/images/gallery/storied-international-106.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+        <div
+          class="gallery-item rounded-lg overflow-hidden relative group aspect-square cursor-pointer"
+        >
+          <img
+            data-src="assets/images/gallery/thumbnails/storied-international-107_thumb.webp"
+            data-original="assets/images/gallery/storied-international-107.webp"
+            alt="Wedding decor"
+            class="lazy w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+      </div>
+      <div class="text-center mt-12">
+        <button
+          id="view-more-btn"
+          class="border border-amber-500 text-amber-700 px-8 py-3 font-medium tracking-wide uppercase text-sm hover:bg-amber-500 hover:text-white transition-colors"
+        >
+          View More
+        </button>
+      </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section
+      id="contact-banner"
+      class="relative bg-cover bg-fixed bg-center"
+      style="height: 300px; background-image: url('assets/images/image2.webp')"
+    >
+      <div class="absolute inset-0 bg-black/60"></div>
+      <div
+        class="relative z-10 flex h-full flex-col items-center justify-center space-y-6 px-4 text-center text-white"
+      >
+        <h2 class="text-4xl font-bold md:text-5xl">Want a Premium Event?</h2>
+        <p class="text-lg md:text-xl">
+          Let us craft an unforgettable experience for you.
+        </p>
+        <button
+          class="border border-white px-8 py-3 text-sm font-medium uppercase tracking-wide text-white transition-colors hover:border-amber-500 hover:bg-amber-500"
+        >
+          Contact Us
+        </button>
+      </div>
+    </section>
+
+    <!-- Featured Events Section -->
+    <section id="featured-events" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12 md:mb-20" data-aos="fade-up">
+          <p
+            class="text-sm font-medium text-amber-600 uppercase tracking-[0.2em] mb-4"
+          >
+            OUR STORIES
+          </p>
+          <h2 class="text-4xl md:text-5xl font-light text-gray-900">
+            Featured Events
+          </h2>
+          <div class="w-16 h-px bg-amber-400 mx-auto mt-4"></div>
+          <p class="max-w-3xl mx-auto mt-6 text-gray-600">
+            Every event we curate is a unique story of love, celebration, and
+            unforgettable moments. Here's a glimpse into some of the beautiful
+            stories we've had the honor of bringing to life.
+          </p>
+        </div>
+        <div class="grid lg:grid-cols-1 items-start">
+          <!-- Event 1 -->
+          <a href="priya-and-rohan.html" class="event-card" data-aos="fade-up">
+            <div class="overflow-hidden rounded-lg shadow-lg h-96">
+              <img
+                src="assets/images/works/work1/banner.webp"
+                alt="Priya & Rohan's Wedding"
+                class="w-full h-full object-cover object-bottom"
+              />
+            </div>
+            <div class="mt-6">
+              <h3 class="text-3xl font-light text-gray-900">Priya & Rohan</h3>
+              <p class="text-amber-600 font-semibold mt-1">
+                A Royal Affair in Udaipur
+              </p>
+              <p class="mt-4 text-gray-600">
+                A breathtaking celebration set against the majestic backdrop of
+                Udaipur's palaces. Every detail, from the floral arrangements to
+                the traditional ceremonies, was curated to reflect their
+                timeless love story.
+              </p>
+            </div>
+          </a>
+          <!-- Event 2 -->
+          <!-- <div class="event-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="overflow-hidden rounded-lg shadow-lg h-96">
+              <img
+                src="assets/images/newlyweds-happily-cut-laugh-taste-wedding-cake.webp"
+                alt="Aisha & Sameer's Wedding"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="mt-6">
+              <h3 class="text-3xl font-light text-gray-900">Aisha & Sameer</h3>
+              <p class="text-amber-600 font-semibold mt-1">
+                A Modern Romance in Mumbai
+              </p>
+              <p class="mt-4 text-gray-600">
+                A chic and contemporary wedding in the heart of Mumbai. The
+                event blended modern aesthetics with heartfelt traditions,
+                creating an unforgettable experience for the couple and their
+                guests.
+              </p>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div
+      id="lightbox"
+      class="fixed inset-0 bg-black/80 flex items-center justify-center hidden z-[100]"
+    >
+      <img
+        id="lightbox-img"
+        src=""
+        alt="Lightbox image"
+        class="w-full max-h-[90vh] object-contain md:w-auto md:max-w-[90vw]"
+      />
+      <button
+        id="lightbox-close"
+        class="absolute top-4 right-4 text-white text-4xl"
+      >
+        &times;
+      </button>
+    </div>
+
+    <section id="contact" class="py-20 bg-gray-50 px-4 md:px-12 lg:px-20">
+      <div class="text-center mb-12 md:mb-20" data-aos="fade-up">
+        <p
+          class="text-sm font-medium text-amber-600 uppercase tracking-[0.2em] mb-4"
+        >
+          CONTACT US
+        </p>
+        <h2 class="text-4xl md:text-5xl font-light text-gray-900">
+          Get In Touch
+        </h2>
+        <div class="w-16 h-px bg-amber-400 mx-auto mt-4"></div>
+        <p class="max-w-3xl mx-auto mt-6 text-gray-600">
+          We would love to hear from you and learn more about your upcoming
+          event. Please feel free to reach out to us with any questions or to
+          schedule a consultation. Let's begin the journey of creating your
+          unforgettable story together.
+        </p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-16 items-start">
+        <div class="contact-info space-y-8" data-aos="fade-right">
+          <!-- <div class="flex items-start">
+            <div class="text-amber-600 mr-4 flex-shrink-0 w-8 h-8">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold text-gray-900">Address</h3>
+              <p class="text-gray-600">
+                123 Event Horizon, Celebration City, 456789
+              </p>
+            </div>
+          </div> -->
+          <div class="flex items-start">
+            <div class="text-amber-600 mr-4 flex-shrink-0 w-8 h-8">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold text-gray-900">Email</h3>
+              <p class="text-gray-600">
+                <a
+                  href="mailto:storiedeventplanners@gmail.com"
+                  class="hover:text-amber-600 transition-colors"
+                  >storiedeventplanners@gmail.com</a
+                >
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start">
+            <div class="text-amber-600 mr-4 flex-shrink-0 w-8 h-8">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M6.621 10.79a16.32 16.32 0 006.598 6.598l2.18-2.18a1 1 0 011.023-.242 12.38 12.38 0 004.383 1.05a1 1 0 011 .998v3.54a1 1 0 01-.998.998A17.962 17.962 0 013 5.002a1 1 0 01.998-.998h3.54a1 1 0 01.998 1c0 1.52.33 3.01.92 4.383a1 1 0 01-.242 1.023l-2.18 2.18z"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold text-gray-900">Phone</h3>
+              <p class="text-gray-600">099611 12025, 𝟿𝟿𝟼𝟷𝟼𝟷𝟸𝟶𝟸𝟻 , 𝟿𝟿𝟼𝟷𝟷𝟷𝟸𝟶𝟸𝟻</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form space-y-6" data-aos="fade-left">
+          <input
+            type="text"
+            placeholder="Your Name"
+            class="w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            class="w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+          />
+          <textarea
+            placeholder="Your Message"
+            rows="6"
+            class="w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+          ></textarea>
+          <button
+            type="submit"
+            class="w-full bg-amber-500 text-white p-4 rounded-lg font-semibold hover:bg-amber-600 transition-colors"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="relative py-20 bg-cover bg-fixed bg-center text-white"
+      style="
+        background-image: url('assets/images/luxurious-dinner-hall-with-large-crystal-chandelier.webp');
+      "
+      data-aos="fade-up"
+    >
+      <div class="absolute inset-0 bg-black/90"></div>
+      <div
+        class="relative z-10 container mx-auto px-4 grid lg:grid-cols-3 gap-12"
+      >
+        <!-- About -->
+        <div data-aos="fade-up">
+          <img
+            src="assets/images/logo.png"
+            alt="Storied International"
+            class="w-40 mb-4"
+          />
+          <p class="text-gray-300">
+            Crafting unforgettable stories and timeless celebrations. Your
+            premier event curator for life's most precious moments.
+          </p>
+        </div>
+        <!-- Quick Links -->
+        <div data-aos="fade-up" data-aos-delay="100">
+          <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="#home" class="hover:text-amber-500">Home</a></li>
+            <li><a href="#about" class="hover:text-amber-500">About Us</a></li>
+            <li>
+              <a href="#services" class="hover:text-amber-500">Services</a>
+            </li>
+            <li><a href="#gallery" class="hover:text-amber-500">Gallery</a></li>
+            <li><a href="#contact" class="hover:text-amber-500">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Contact Info -->
+        <div data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-xl font-semibold mb-4">Contact Us</h3>
+          <div class="space-y-4">
+            <!-- <div class="flex items-start">
+              <div class="flex-shrink-0 w-6 h-6 mr-3">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"
+                  />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"
+                  />
+                </svg>
+              </div>
+              <p class="text-gray-300">
+                123 Event Horizon, Celebration City, 456789
+              </p>
+            </div> -->
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-6 h-6 mr-3">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
+                  />
+                </svg>
+              </div>
+              <p class="text-gray-300">storiedeventplanners@gmail.com</p>
+            </div>
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-6 h-6 mr-3">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6.621 10.79a16.32 16.32 0 006.598 6.598l2.18-2.18a1 1 0 011.023-.242 12.38 12.38 0 004.383 1.05a1 1 0 011 .998v3.54a1 1 0 01-.998.998A17.962 17.962 0 013 5.002a1 1 0 01.998-.998h3.54a1 1 0 01.998 1c0 1.52.33 3.01.92 4.383a1 1 0 01-.242 1.023l-2.18 2.18z"
+                  />
+                </svg>
+              </div>
+              <p class="text-gray-300">099611 12025, 𝟿𝟿𝟼𝟷𝟼𝟷𝟸𝟶𝟸𝟻 , 𝟿𝟿𝟼𝟷𝟷𝟷𝟸𝟶𝟸𝟻</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="relative z-10 text-center text-gray-400 mt-12 pt-8 border-t border-gray-700"
+      >
+        <p>&copy; 2025 Storied International. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/gallery.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+  </body>
+</html>

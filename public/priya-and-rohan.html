@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Priya & Rohan's Wedding - Storied International</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </head>
+  <body class="overflow-x-hidden">
+    <header id="home" class="relative z-50">
+      <nav
+        id="nav-main"
+        class="absolute top-0 left-0 right-0 z-[99] w-full bg-black/10 transition-all duration-1000"
+      >
+        <div
+          class="flex justify-between items-center px-4 sm:px-10 py-2 max-w-screen-2xl mx-auto"
+        >
+          <div>
+            <a href="index.html">
+              <img
+                src="assets/images/logo.png"
+                alt="Storied International"
+                class="w-32"
+              />
+            </a>
+          </div>
+          <!-- Desktop Menu -->
+          <div class="hidden md:block">
+            <ul class="flex gap-3 text-white transition-colors duration-300">
+              <li>
+                <a
+                  href="index.html#home"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  Home
+                </a>
+              </li>
+              <li>
+                <a
+                  href="index.html#about"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  About Us
+                </a>
+              </li>
+              <li>
+                <a
+                  href="index.html#services"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  Services
+                </a>
+              </li>
+              <li>
+                <a
+                  href="index.html#contact"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  Contact Us
+                </a>
+              </li>
+              <li>
+                <a
+                  href="index.html#gallery"
+                  class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+                >
+                  <span
+                    class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                  ></span>
+                  Gallery
+                </a>
+              </li>
+            </ul>
+          </div>
+          <!-- Mobile Menu Button -->
+          <div class="md:hidden">
+            <button id="mobile-menu-button-main" class="text-white">
+              <svg
+                class="w-8 h-8"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div
+          id="mobile-menu-main"
+          class="hidden md:hidden bg-black/50 backdrop-blur-sm"
+        >
+          <ul class="flex flex-col items-center gap-4 py-4 text-white">
+            <li><a href="index.html#home" class="mobile-menu-link">Home</a></li>
+            <li>
+              <a href="index.html#about" class="mobile-menu-link">About Us</a>
+            </li>
+            <li>
+              <a href="index.html#services" class="mobile-menu-link"
+                >Services</a
+              >
+            </li>
+            <li>
+              <a href="index.html#gallery" class="mobile-menu-link">Gallery</a>
+            </li>
+            <li>
+              <a href="index.html#contact" class="mobile-menu-link"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Banner Section -->
+      <section
+        class="relative h-[60vh] bg-cover bg-center bg-fixed"
+        style="background-image: url('assets/images/works/work1/banner.webp')"
+      >
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div
+          class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center"
+        >
+          <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold">
+            Priya & Rohan
+          </h1>
+          <p class="text-lg md:text-xl mt-4">A Royal Affair in Udaipur</p>
+        </div>
+      </section>
+    </header>
+
+    <nav
+      id="nav-scrolled"
+      class="fixed top-0 left-0 right-0 z-[98] w-full bg-stone-800 text-white transition-all duration-1000 transform -translate-y-full"
+    >
+      <div
+        class="flex justify-between items-center px-4 sm:px-10 py-2 max-w-screen-2xl mx-auto"
+      >
+        <div>
+          <a href="index.html">
+            <img
+              src="assets/images/logo.png"
+              alt="Storied International"
+              class="w-32"
+            />
+          </a>
+        </div>
+        <!-- Desktop Menu -->
+        <div class="hidden md:block">
+          <ul class="flex gap-3 text-white transition-colors duration-300">
+            <li>
+              <a
+                href="index.html#home"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                Home
+              </a>
+            </li>
+            <li>
+              <a
+                href="index.html#about"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                About Us
+              </a>
+            </li>
+            <li>
+              <a
+                href="index.html#services"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                Services
+              </a>
+            </li>
+            <li>
+              <a
+                href="index.html#contact"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                Contact Us
+              </a>
+            </li>
+            <li>
+              <a
+                href="index.html#gallery"
+                class="group relative inline-block overflow-hidden rounded border border-transparent bg-transparent px-3 py-1 text-xl font-medium text-white hover:text-white focus:outline-none focus:ring active:bg-transparent active:text-white"
+              >
+                <span
+                  class="ease absolute bottom-0 right-0 h-0 w-0 border-b-2 border-white transition-all duration-500 group-hover:w-full"
+                ></span>
+                Gallery
+              </a>
+            </li>
+          </ul>
+        </div>
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <button id="mobile-menu-button-scrolled" class="text-white">
+            <svg
+              class="w-8 h-8"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu-scrolled"
+        class="hidden md:hidden bg-stone-800/90 backdrop-blur-sm"
+      >
+        <ul class="flex flex-col items-center gap-4 py-4 text-white">
+          <li>
+            <a href="index.html#home" class="mobile-menu-link">Home</a>
+          </li>
+          <li>
+            <a href="index.html#about" class="mobile-menu-link">About Us</a>
+          </li>
+          <li>
+            <a href="index.html#services" class="mobile-menu-link">Services</a>
+          </li>
+          <li>
+            <a href="index.html#gallery" class="mobile-menu-link">Gallery</a>
+          </li>
+          <li>
+            <a href="index.html#contact" class="mobile-menu-link">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Description Section -->
+    <section class="py-20 px-4 md:px-12 lg:px-20 bg-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl md:text-5xl font-light text-gray-900">
+          A Timeless Love Story
+        </h2>
+        <div class="w-16 h-px bg-amber-400 mx-auto mt-4"></div>
+        <p class="text-gray-600 mt-6 leading-relaxed">
+          A breathtaking celebration set against the majestic backdrop of
+          Udaipur's palaces. Every detail, from the floral arrangements to the
+          traditional ceremonies, was curated to reflect their timeless love
+          story. The event was a beautiful blend of traditional rituals and
+          modern festivities, creating memories that will be cherished for a
+          lifetime.
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-gray-50 px-4 md:px-12 lg:px-20">
+      <div class="text-center mb-12 md:mb-20">
+        <h2 class="text-4xl md:text-5xl font-light text-gray-900">
+          Captured Moments
+        </h2>
+        <div class="w-16 h-px bg-amber-400 mx-auto mt-4"></div>
+      </div>
+      <div
+        id="gallery-grid"
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8"
+      >
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-1.webp"
+            alt="Priya & Rohan's Wedding Photo 1"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-1.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-2.webp"
+            alt="Priya & Rohan's Wedding Photo 2"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-2.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-3.webp"
+            alt="Priya & Rohan's Wedding Photo 3"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-3.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-4.webp"
+            alt="Priya & Rohan's Wedding Photo 4"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-4.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-5.webp"
+            alt="Priya & Rohan's Wedding Photo 5"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-5.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-6.webp"
+            alt="Priya & Rohan's Wedding Photo 6"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-6.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-7.webp"
+            alt="Priya & Rohan's Wedding Photo 7"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-7.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-8.webp"
+            alt="Priya & Rohan's Wedding Photo 8"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-8.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-9.webp"
+            alt="Priya & Rohan's Wedding Photo 9"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-9.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-10.webp"
+            alt="Priya & Rohan's Wedding Photo 10"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-10.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-11.webp"
+            alt="Priya & Rohan's Wedding Photo 11"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-11.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-12.webp"
+            alt="Priya & Rohan's Wedding Photo 12"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-12.webp"
+          />
+        </div>
+        <div class="gallery-item rounded-lg overflow-hidden relative group">
+          <img
+            src="assets/images/works/work1/work-1-13.webp"
+            alt="Priya & Rohan's Wedding Photo 13"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            data-original="assets/images/works/work1/work-1-13.webp"
+          />
+        </div>
+      </div>
+      <div class="text-center mt-12">
+        <a
+          href="index.html#featured-events"
+          class="border border-amber-500 text-amber-700 px-8 py-3 font-medium tracking-wide uppercase text-sm hover:bg-amber-500 hover:text-white transition-colors"
+        >
+          Back to Our Works
+        </a>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div
+      id="lightbox"
+      class="fixed inset-0 bg-black/80 flex items-center justify-center hidden z-[100]"
+    >
+      <img
+        id="lightbox-img"
+        src=""
+        alt="Lightbox image"
+        class="w-full max-h-[90vh] object-contain md:w-auto md:max-w-[90vw]"
+      />
+      <button
+        id="lightbox-close"
+        class="absolute top-4 right-4 text-white text-4xl"
+      >
+        &times;
+      </button>
+    </div>
+
+    <!-- Footer -->
+    <footer
+      class="relative py-20 bg-cover bg-fixed bg-center text-white"
+      style="
+        background-image: url('assets/images/luxurious-dinner-hall-with-large-crystal-chandelier.webp');
+      "
+    >
+      <div class="absolute inset-0 bg-black/90"></div>
+      <div
+        class="relative z-10 container mx-auto px-4 grid lg:grid-cols-3 gap-12"
+      >
+        <!-- About -->
+        <div>
+          <img
+            src="assets/images/logo.png"
+            alt="Storied International"
+            class="w-40 mb-4"
+          />
+          <p class="text-gray-300">
+            Crafting unforgettable stories and timeless celebrations. Your
+            premier event curator for life's most precious moments.
+          </p>
+        </div>
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li>
+              <a href="index.html#home" class="hover:text-amber-500">Home</a>
+            </li>
+            <li>
+              <a href="index.html#about" class="hover:text-amber-500"
+                >About Us</a
+              >
+            </li>
+            <li>
+              <a href="index.html#services" class="hover:text-amber-500"
+                >Services</a
+              >
+            </li>
+            <li>
+              <a href="index.html#gallery" class="hover:text-amber-500"
+                >Gallery</a
+              >
+            </li>
+            <li>
+              <a href="index.html#contact" class="hover:text-amber-500"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+        <!-- Contact Info -->
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Contact Us</h3>
+          <div class="space-y-4">
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-6 h-6 mr-3">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
+                  />
+                </svg>
+              </div>
+              <p class="text-gray-300">storiedeventplanners@gmail.com</p>
+            </div>
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-6 h-6 mr-3">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6.621 10.79a16.32 16.32 0 006.598 6.598l2.18-2.18a1 1 0 011.023-.242 12.38 12.38 0 004.383 1.05a1 1 0 011 .998v3.54a1 1 0 01-.998.998A17.962 17.962 0 013 5.002a1 1 0 01.998-.998h3.54a1 1 0 01.998 1c0 1.52.33 3.01.92 4.383a1 1 0 01-.242 1.023l-2.18 2.18z"
+                  />
+                </svg>
+              </div>
+              <p class="text-gray-300">099611 12025, 𝟿𝟿𝟼𝟷𝟼𝟷𝟸𝟶𝟸𝟻 , 𝟿𝟿𝟼𝟷𝟷𝟷𝟸𝟶𝟸𝟻</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="relative z-10 text-center text-gray-400 mt-12 pt-8 border-t border-gray-700"
+      >
+        <p>&copy; 2025 Storied International. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/gallery.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
